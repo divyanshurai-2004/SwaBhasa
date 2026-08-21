@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Translator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <h1>🌍 Smart Translator</h1>
+    <p class="subtitle">Speak. Translate. Connect.</p>
+
+    <!-- Voice -->
+    <div class="card">
+        <h2>🎤 Voice Translator</h2>
+
+        <select id="voiceLang"></select>
+
+        <div id="mic" class="mic"></div>
+
+        <div class="buttons">
+            <button id="startBtn" onclick="startVoice()">▶ Start</button>
+            <button id="stopBtn" onclick="stopVoice()" disabled>■ Stop</button>
+        </div>
+
+        <label>
+            <input type="checkbox" id="doneCheck" disabled> Done
+        </label>
+
+        <textarea id="inputText" readonly></textarea>
+        <textarea id="outputText" readonly></textarea>
+    </div>
+
+    <!-- Text -->
+    <div class="card">
+        <h2>✍️ Text Translator</h2>
+
+        <div class="row">
+            <select id="srcLang"></select>
+            <select id="tgtLang"></select>
+        </div>
+
+        <textarea id="inputBox"></textarea>
+
+        <button class="primary" onclick="translateText()">Translate</button>
+
+        <textarea id="outputBox"></textarea>
+
+        <div class="buttons">
+            <button onclick="pasteText()">Paste</button>
+            <button onclick="copyText()">Copy</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

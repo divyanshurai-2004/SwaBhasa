@@ -1,0 +1,8 @@
+flask
+flask-cors
+sounddevice
+scipy
+faster-whisper
+transformers
+gtts
+torch
