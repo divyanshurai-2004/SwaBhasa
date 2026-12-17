@@ -37,7 +37,7 @@ SwaBhasa is a real-time multilingual speech translation application designed to 
 
 ### Contribution
 
-All four team members contributed equally to the development of SwaBhasa, including project design, implementation, testing, integration, and documentation.
+All the four team members contributed equally to the development of SwaBhasa, including project design, implementation, testing, integration, and documentation.
 
 ## Project Structure
 
